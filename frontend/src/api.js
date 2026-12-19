@@ -1,10 +1,7 @@
 
 import Cookies from "js-cookie";
 
-const configuredBaseUrl = import.meta.env.VITE_API_BASE_URL;
-
-export const BASE_URL =
-  configuredBaseUrl || "http://localhost:8000";
+export const BASE_URL = "https://gadgethub-backend-6mhe.onrender.com";
 
 export const apiUrl = (path) => `${BASE_URL}${path}`;
 
